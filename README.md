@@ -36,6 +36,24 @@ Edit `data/cards.tsv` and add references to `data/sources.json`. Keep card IDs s
 
 ## Phone access
 
+[Download Criterion as a ZIP](https://github.com/sestoeckl/Criterion/archive/refs/heads/main.zip) on your phone. The `app/index.html` file contains the quiz and all 43 cards. Once downloaded, you can study offline without a computer or a ChatGPT account.
+
+### iPhone
+
+1. Install [Sitecase from the App Store](https://apps.apple.com/us/app/html-viewer-sitecase/id6762896369).
+2. In **Files**, open **Downloads** and tap the Criterion ZIP to extract it.
+3. Open the extracted folder, then **app**. Touch and hold **index.html**, tap **Share**, and choose **Sitecase**. If Sitecase is missing from the share sheet, open Sitecase and import the same file from **Files**.
+
+### Android
+
+1. In **Files** or **My Files**, open **Downloads** and extract the Criterion ZIP.
+2. Open the extracted folder, then **app**, and tap **index.html**. Choose **Chrome** if prompted.
+3. If the file opens as text, touch and hold **index.html** and choose **Open with → Chrome**, if available.
+
+To check whether your phone saves progress, start a **Due + new** round, reveal an answer, and rate the card. Reopen the same file in the same app and check **Cards practiced**.
+
+### Use your computer over Wi-Fi
+
 On the same trusted Wi-Fi network, you can serve the downloaded app from your computer using `python -m http.server 8000 --bind 0.0.0.0 --directory app`. Open `http://<computer-LAN-IP>:8000` in your phone's browser. Other devices on the network can also reach the app while the server runs. Stop it with Ctrl+C when finished.
 
 ## How the study flow works
