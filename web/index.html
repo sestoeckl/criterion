@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123a32"><meta name="description" content="Recall, compare and revisit adult psychopathology concepts in short, focused study sessions."><title>Criterion | Psychopathology Study</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><style>__CSS__</style></head>
+<body>
+<a href="#main" class="skip">Skip to study</a>
+<header class="top"><div class="wrap head"><a class="wordmark" href="./index.html" aria-label="Criterion home"><span class="mark" aria-hidden="true">C</span>Criterion<span class="brand-sub">STUDY LAB</span></a><nav aria-label="Main navigation"><button type="button" data-view="study" aria-current="page">Study</button><button type="button" data-view="library">Browse</button></nav></div></header>
+<main id="main" class="wrap" tabindex="-1">
+<section id="study-view">
+  <div class="hero"><p class="eyebrow">ADULT PSYCHOPATHOLOGY</p><h1>Recall it.<br><em>Then check it.</em></h1><p>Learn key thresholds, tell similar disorders apart, and test yourself with short fictional cases.</p></div>
+  <div class="metrics" aria-label="Deck progress"><div><strong id="due">0</strong><span>Due for review</span></div><div><strong id="fresh">0</strong><span>New cards</span></div><div><strong id="seen">0</strong><span>Cards practiced</span></div></div>
+  <div class="panel" id="setup">
+    <div class="panel-head"><p class="eyebrow">YOUR NEXT SESSION</p><h2>Choose a practice round</h2></div>
+    <form id="launcher">
+      <div class="inputs"><label>Topic<select id="group"><option value="All">All topics</option></select></label><label>Cards<select id="size"><option value="5">5</option><option value="10" selected>10</option><option value="20">20</option><option value="1000">All available</option></select></label></div>
+      <fieldset><legend>Mode</legend><div class="modes">
+      <label><input type="radio" name="mode" value="review" checked><span><b>Due + new</b><small>Build a review habit</small></span></label>
+      <label><input type="radio" name="mode" value="all"><span><b>Mixed quiz</b><small>Practice without changing due dates</small></span></label>
+      <label><input type="radio" name="mode" value="cases"><span><b>Cases only</b><small>Apply the distinctions</small></span></label>
+      </div></fieldset>
+      <p id="hint" class="muted"></p><button id="start" class="primary" type="submit">Start practice</button>
+    </form>
+  </div>
+  <div id="session" class="panel" hidden>
+    <div class="session-top"><p class="eyebrow" id="round-meta"></p><button type="button" class="subtle" id="end">End round</button></div>
+    <progress id="bar" aria-label="Round progress" max="10" value="0"></progress>
+    <p class="tag" id="card-label"></p><h2 id="cue" tabindex="-1"></h2>
+    <label id="recall-label" for="recall">Try answering before you reveal <span>(optional)</span></label><textarea id="recall" rows="3" placeholder="Type your answer, say it aloud, or think it through…"></textarea>
+    <button id="reveal" class="primary" type="button">Reveal answer</button>
+    <div id="feedback" hidden><div class="answer"><p class="eyebrow">MODEL ANSWER</p><p id="answer" tabindex="-1"></p><p id="detail"></p></div>
+    <p class="muted" id="grade-label">How much did you remember without looking?</p><div id="grades" class="grades"></div></div>
+  </div>
+  <div id="results" class="panel" hidden><p class="eyebrow">ROUND SUMMARY</p><h2 id="result-title" tabindex="-1">Round complete</h2><p id="result-copy"></p><div id="result-counts" class="metrics"></div><div class="actions"><button id="retry" class="primary" type="button">Retry missed cards</button><button id="home" class="secondary" type="button">Choose another round</button></div></div>
+</section>
+<section id="library-view" hidden><div class="hero compact"><p class="eyebrow">DECK LIBRARY</p><h1>Browse the deck.</h1><p>Read a card, close it, then see what you can recall on your own.</p></div><div class="panel"><div class="inputs"><label>Find a topic<input id="search" type="search" placeholder="Search titles or prompts"></label><label>Topic<select id="browse-group"><option value="All">All topics</option></select></label></div><p id="matches" class="muted" aria-live="polite"></p><div id="browse-list"></div></div></section>
+<div id="storage-notice" class="notice" role="status" hidden></div>
+<details class="about"><summary>About the deck and sources</summary><p>This independent study aid uses original summaries and fictional cases, not the official DSM-5-TR text. It is selective and not designed for self-diagnosis, clinical decisions or use with real patient information. Verify exact wording, exceptions and updates in the manual.</p><p>Within a review round, overdue cards come before new ones. Misses return in 10 minutes; successful retrieval extends the interval. Mixed quiz, Cases, and Retry do not move due dates. The intervals are a simple heuristic, not a validated adaptive model.</p><p>Progress stays in this browser on this device. Typed answers are not saved or sent. You can install the app from your browser menu when supported; it works offline after the initial successful hosted load on compatible browsers.</p><ul id="source-links"></ul></details>
+</main><footer class="wrap foot">CRITERION <span>Independent study aid · DSM-5-TR concepts</span></footer>
+<script id="config" type="application/json">__CONFIG__</script><script>__ENGINE__</script><script>__APP__</script>
+</body></html>
